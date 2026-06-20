@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - Nugget
+  - Coin
+  - Key
+  - Projectile
+  - CheckPoint
+  - Enemy
+  - Skull
+  - Bush
+  - Death
+  - HealthPotion
+  - JumpPotion
+  - StrengthPotion
+  - Chest
+  - Frab
+  - Cloud
+  - FrabTrigger
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Attackable
+  - Bounds
+  - Player
+  - Hidden
+  - Cloud
+  - Frab
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background Sky
+    uniqueID: 3707978331
+    locked: 0
+  - name: Clouds
+    uniqueID: 3452996869
+    locked: 0
+  - name: Background Water Refleks
+    uniqueID: 1771033845
+    locked: 0
+  - name: Frab Lobby
+    uniqueID: 1887040045
+    locked: 0
+  - name: Background Objects
+    uniqueID: 4021198121
+    locked: 0
+  - name: Checkpoint flag
+    uniqueID: 1596283705
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Player Particles
+    uniqueID: 3839567853
+    locked: 0
+  - name: Foreground Objects
+    uniqueID: 1771746425
+    locked: 0
+  - name: Foreground Water
+    uniqueID: 56223157
+    locked: 0
+  - name: Foreground Water Refleks
+    uniqueID: 567075607
+    locked: 0

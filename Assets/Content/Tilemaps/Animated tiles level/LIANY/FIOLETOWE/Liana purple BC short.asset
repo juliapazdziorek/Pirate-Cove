@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Liana purple BC short
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 21300000, guid: 7198d048b0c864826afa5a1bf9be5d7f, type: 3}
+  - {fileID: 21300000, guid: 47799e115a56a4839af05d6c22f6d6aa, type: 3}
+  - {fileID: 21300000, guid: dfb2e956387ac4ed891fd5fb41f0cfd7, type: 3}
+  - {fileID: 21300000, guid: 00bf75972a3cb45ae9c2fe957c5215ae, type: 3}
+  - {fileID: 21300000, guid: 32c7c131087544d8eb5316f18328de5d, type: 3}
+  - {fileID: 21300000, guid: f2b4525b8d58f45a1a83cfb47eb8049a, type: 3}
+  - {fileID: 21300000, guid: af2ada52d97554321ab31a7b5324e062, type: 3}
+  - {fileID: 21300000, guid: cd8294ebbd0aa4101a0f1a7a8aa239ad, type: 3}
+  m_MinSpeed: 4
+  m_MaxSpeed: 5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

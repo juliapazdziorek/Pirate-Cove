@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Water R
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: -53669653, guid: 002d5414888eb4dd0889ce40433de050, type: 3}
+  - {fileID: 1420797145, guid: dc14f9a8db91d4b36b5f890ff6ea2c9a, type: 3}
+  - {fileID: -1821925113, guid: 8a910976367884db590529c9b1b5b335, type: 3}
+  - {fileID: -1063496082, guid: 6d0463a1b25bb46f992ae0e371fe84cc, type: 3}
+  m_MinSpeed: 6
+  m_MaxSpeed: 6
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

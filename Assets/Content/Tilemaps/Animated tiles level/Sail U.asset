@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Sail U
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 1663321032, guid: ada377baa011c478fb598e76acc8f4a9, type: 3}
+  - {fileID: 1598939791, guid: c5ffa5bd114f647e58a4ea7f99e16550, type: 3}
+  - {fileID: -15174835, guid: 9490a490dde4a41e19cc557fff377ada, type: 3}
+  - {fileID: 971723097, guid: 615815dd2a2834bc5b79c7c5b600411d, type: 3}
+  - {fileID: -2045846988, guid: b427e0a50d7434a7db7a0377ef47d509, type: 3}
+  - {fileID: 1699724291, guid: 05a612f1fb4654463a6ee77d8dc049f7, type: 3}
+  - {fileID: 23309382, guid: b9d27a33777674aaf917cd333d675e47, type: 3}
+  - {fileID: -23610364, guid: 27468728ac24a422e8ae32ef4ede4701, type: 3}
+  m_MinSpeed: 4
+  m_MaxSpeed: 4
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

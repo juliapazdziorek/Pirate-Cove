@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Palm
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: -1984473448, guid: 675b0189e00d445ac959dca4e4044fd0, type: 3}
+  - {fileID: 710828883, guid: dfdca67710db34454aa7ea714144b6e5, type: 3}
+  - {fileID: 1414139882, guid: 72649e6757524461baf12f12c3813496, type: 3}
+  - {fileID: 1451493891, guid: 7ae9b18b915ef4f8aae0f277db5436f7, type: 3}
+  m_MinSpeed: 4
+  m_MaxSpeed: 5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 2
+  m_TileAnimationFlags: 0

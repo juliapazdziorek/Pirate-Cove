@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Chain Big B
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: -1178299538, guid: d47270349081643b996380833bd8f94b, type: 3}
+  - {fileID: 1607629123, guid: e4b34da3c048646e5ac4f8ba5bb31730, type: 3}
+  - {fileID: 1062020634, guid: add270906e6a34dd5ab003d05a4d4fbc, type: 3}
+  - {fileID: -54542729, guid: f076148aa32ca4e99af0e3d2e22a4684, type: 3}
+  - {fileID: -2123337256, guid: a79d521e133f34117b1e090d75cb2dbc, type: 3}
+  - {fileID: -736679005, guid: cf0493ea706764051ba3f1ad45700e25, type: 3}
+  - {fileID: -566795020, guid: 9ada3699ffa8c4f44896a254f64a2ba3, type: 3}
+  - {fileID: -2093871969, guid: 67563a19e1b8c41878bb23d47c5843c9, type: 3}
+  m_MinSpeed: 4
+  m_MaxSpeed: 4
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

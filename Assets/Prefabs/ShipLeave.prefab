@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3740705543180536967
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1506568160837125117, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2889742360717734691, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_Size.x
+      value: 0.875
+      objectReference: {fileID: 0}
+    - target: {fileID: 2889742360717734691, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_Size.y
+      value: 1.5625
+      objectReference: {fileID: 0}
+    - target: {fileID: 2889742360717734691, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: ada377baa011c478fb598e76acc8f4a9, type: 3}
+    - target: {fileID: 2889742360717734691, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4957998421444697568, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6820270860758343095, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      propertyPath: m_Name
+      value: ShipLeave
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6820270860758343095, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5357516554689282899}
+  m_SourcePrefab: {fileID: 100100000, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+--- !u!95 &247411266294650141 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: -5726506270237632102, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+  m_PrefabInstance: {fileID: 3740705543180536967}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &4109537695039683768 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 784089358162899007, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+  m_PrefabInstance: {fileID: 3740705543180536967}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7876760465952379184 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6820270860758343095, guid: 4d98daa39c5c20049aada2e5e3eb40b9, type: 3}
+  m_PrefabInstance: {fileID: 3740705543180536967}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5357516554689282899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7876760465952379184}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2456bb191bdc463429902ce5e2fa8f3a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sailing: 0
+  boat: {fileID: 247411266294650141}
+  sail: {fileID: 4109537695039683768}
+  ship: {fileID: 7876760465952379184}

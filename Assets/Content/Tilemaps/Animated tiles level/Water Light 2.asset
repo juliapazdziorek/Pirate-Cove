@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Water Light 2
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: -1273642514, guid: 7bc9ce1a4580241f3bf66220fe69b1ee, type: 3}
+  - {fileID: 2032769653, guid: 8486b1c6225ba4da28861d25ed87c539, type: 3}
+  - {fileID: -711830091, guid: a63bb9350b88a4cffb75a229f2fb0ca8, type: 3}
+  - {fileID: 148325139, guid: 3874acb36d4a84d11bc655c731824717, type: 3}
+  - {fileID: 495982775, guid: f5124ff905c4f43e7b4f925fd97deee5, type: 3}
+  - {fileID: 193071447, guid: 12840b48028c745b3b708c8f31dc8fb5, type: 3}
+  m_MinSpeed: 5
+  m_MaxSpeed: 5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

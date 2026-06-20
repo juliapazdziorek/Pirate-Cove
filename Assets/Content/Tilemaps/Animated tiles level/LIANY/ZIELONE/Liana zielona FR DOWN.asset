@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Liana zielona FR DOWN
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 1717890637, guid: b371a697b9b164d53ada4d479a91d580, type: 3}
+  - {fileID: -1278806145, guid: 003be3098bf694a8bb72b3f24b872516, type: 3}
+  - {fileID: -681958466, guid: 0668220d685c9456ca292b9bf9659ac0, type: 3}
+  - {fileID: -313667386, guid: 5d235fbe8e6a24284bf608239528fe1c, type: 3}
+  - {fileID: 613666806, guid: 9133e1c5c922444d2a95a65d8f06499d, type: 3}
+  - {fileID: 1904212259, guid: fee3c7b88999a439a9c13e4f742eb141, type: 3}
+  - {fileID: -1552253000, guid: c8f52670e519a42dc9af3e9592a1acb4, type: 3}
+  - {fileID: 1379120868, guid: e413d27b1ce10423c93225df2ff1fbc5, type: 3}
+  m_MinSpeed: 4
+  m_MaxSpeed: 5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

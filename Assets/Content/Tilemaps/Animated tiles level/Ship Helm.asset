@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Ship Helm
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 21300000, guid: 781f1613244c0467a993530e1f496d86, type: 3}
+  - {fileID: 21300000, guid: a5fd3ef5164864d87b7fcbf0af7695b5, type: 3}
+  - {fileID: 21300000, guid: cdc58a3b0c83044bb82e86bdf2d02fa4, type: 3}
+  - {fileID: 21300000, guid: 64f471d71b4d4450590f2edf19816773, type: 3}
+  - {fileID: 21300000, guid: 6de095652553f4ebb814f47746943cea, type: 3}
+  - {fileID: 21300000, guid: 005b31a0ae12a4cb6975023935eeceaf, type: 3}
+  - {fileID: 21300000, guid: 87a9e08d583fc4e508a107d80ef05d47, type: 3}
+  - {fileID: 21300000, guid: 755422994a1de46a9a5b616cfeb9cdab, type: 3}
+  - {fileID: 21300000, guid: 2f6912033e4ec4242be7832e379f2050, type: 3}
+  - {fileID: 21300000, guid: dc161af0c3d154964b9bed2030cf791f, type: 3}
+  m_MinSpeed: 7
+  m_MaxSpeed: 7
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

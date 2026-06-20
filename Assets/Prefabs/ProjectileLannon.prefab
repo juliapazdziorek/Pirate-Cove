@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1557318614547560144
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4411768881465775230, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_Name
+      value: ProjectileLannon
+      objectReference: {fileID: 0}
+    - target: {fileID: 5838920136872950236, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_Radius
+      value: 0.24142188
+      objectReference: {fileID: 0}
+    - target: {fileID: 5838920136872950236, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.013222754
+      objectReference: {fileID: 0}
+    - target: {fileID: 5838920136872950236, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.013222747
+      objectReference: {fileID: 0}
+    - target: {fileID: 7942575502861829238, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_BodyType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468648394490694110, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: -2734164212791865398, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4411768881465775230, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -6657863903891821458}
+  m_SourcePrefab: {fileID: 100100000, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+--- !u!1 &2928876235982774958 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4411768881465775230, guid: 3e165c30d082dac42b4e1f57553588e8, type: 3}
+  m_PrefabInstance: {fileID: 1557318614547560144}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-6657863903891821458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2928876235982774958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d244e001b35493a87153b7c8548bee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  settings: {fileID: 11400000, guid: 16615d44618b1d440ae78004bac40a06, type: 2}
+  GroundLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  boxSize: {x: 0.4, y: 0.4}
+  castDistance: 0
