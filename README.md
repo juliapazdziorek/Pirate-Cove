@@ -4,7 +4,7 @@ A single-player 2D pirate platformer. You're a pirate sailing from island to isl
 
 Built over **six weeks** as a university project at **PJATK**. The goal here was first and foremost to **learn and get to know the Unity engine** — to build a complete, playable little adventure from scratch.
 
-
+https://github.com/user-attachments/assets/154d876c-05ad-437c-a0f1-c0cfdbec345c
 
 ---
 
